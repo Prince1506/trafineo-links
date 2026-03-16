@@ -1,0 +1,10 @@
+[
+ {
+   "relation": ["delegate_permission/common.handle_all_urls"],
+   "target": {
+     "namespace": "android_app",
+     "package_name": "com.trafineo.wl",
+     "sha256_cert_fingerprints": ["C9:3B:2D:8E:D1:D8:C6:67:34:1E:AA:1B:94:76:A1:31:9C:9D:DE:99:DB:7B:41:6E:CD:B0:BF:B7:9C:5A:A3:E5"]
+   }
+ }
+]
