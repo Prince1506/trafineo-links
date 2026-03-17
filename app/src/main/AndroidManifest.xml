@@ -22,13 +22,7 @@
                 <category android:name="android.intent.category.BROWSABLE"/>
                 <data
                     android:scheme="https"
-                    android:host="fir-host1-d0006.web.app"
-                    android:pathPrefix="/aral"/>
-
-                <data
-                    android:scheme="https"
-                    android:host="fir-host1-d0006.firebaseapp.com"
-                    android:pathPrefix="/aral"/>
+                    android:host="aral-app.web.app" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

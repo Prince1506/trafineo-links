@@ -23,7 +23,6 @@ class MainActivity : ComponentActivity() {
             MyApplicationTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
@@ -36,11 +35,13 @@ class MainActivity : ComponentActivity() {
             Log.d("DeepLink", "Token: $token")
         }
     }
-
     @Composable
-    fun Greeting(name: String, modifier: Modifier = Modifier) {
+    fun Greeting(modifier: Modifier = Modifier) {
+
+        val variant = BuildConfig.FLAVOR
+
         Text(
-            text = "Hello $name!",
+            text = "Hello $variant!",
             modifier = modifier
         )
     }
@@ -49,7 +50,7 @@ class MainActivity : ComponentActivity() {
     @Composable
     fun GreetingPreview() {
         MyApplicationTheme {
-            Greeting("Android")
+            Greeting()
         }
     }
 

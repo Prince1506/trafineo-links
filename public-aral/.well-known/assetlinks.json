@@ -3,16 +3,6 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.example.myapplication",
-      "sha256_cert_fingerprints": [
-        "A5:83:8A:72:B4:1B:9D:D7:AF:1E:EE:49:AB:64:13:A2:0F:0F:92:8F:71:6D:90:2A:53:75:4B:1B:6E:4B:E9:E2"
-      ]
-    }
-  },
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
       "package_name": "com.example.myapplication1",
       "sha256_cert_fingerprints": [
         "A5:83:8A:72:B4:1B:9D:D7:AF:1E:EE:49:AB:64:13:A2:0F:0F:92:8F:71:6D:90:2A:53:75:4B:1B:6E:4B:E9:E2"

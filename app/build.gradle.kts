@@ -3,9 +3,9 @@ plugins {
     alias(libs.plugins.kotlin.compose)
     id("com.google.gms.google-services")
 }
-
 android {
     namespace = "com.example.myapplication"
+
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -22,6 +22,23 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    flavorDimensions += "brand"
+
+    productFlavors {
+
+        create("aral") {
+            dimension = "brand"
+            applicationId = "com.example.myapplication1"
+            versionNameSuffix = "-aral"
+        }
+
+        create("bp") {
+            dimension = "brand"
+            applicationId = "com.example.myapplication2"
+            versionNameSuffix = "-bp"
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
@@ -31,11 +48,14 @@ android {
             )
         }
     }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
+
     buildFeatures {
+        buildConfig = true
         compose = true
     }
 }

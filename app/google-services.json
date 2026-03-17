@@ -7,9 +7,9 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:314911526112:android:7d6e40750f89b4b3285485",
+        "mobilesdk_app_id": "1:314911526112:android:8bc74af66d50193a285485",
         "android_client_info": {
-          "package_name": "com.example.myapplicatio"
+          "package_name": "com.example.myapplication1"
         }
       },
       "oauth_client": [],
@@ -26,9 +26,9 @@
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:314911526112:android:b1b495b4abec262b285485",
+        "mobilesdk_app_id": "1:314911526112:android:7320d9d55bee48e8285485",
         "android_client_info": {
-          "package_name": "com.example.myapplication"
+          "package_name": "com.example.myapplication2"
         }
       },
       "oauth_client": [],
